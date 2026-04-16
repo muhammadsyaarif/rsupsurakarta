@@ -20,7 +20,7 @@ export default function Home() {
       />
     </div>
     <h1 className="text-xl font-semibold tracking-wide">
-      Website Pengisian Data
+      Website Monitoring dan Evaluasi Kepatuhan SPO
     </h1>
   </div>
 
@@ -66,7 +66,7 @@ export default function Home() {
 
             <a href="https://forms.gle/wZ5UUBkCPjXeE7b6A" target="_blank" rel="noopener noreferrer">
               <button className="w-full py-3 bg-gray-200 text-gray-800 rounded-xl hover:bg-gray-300 active:scale-95 transition-all duration-200 font-medium shadow-sm hover:shadow-md">
-                Form Pendataan
+                Form Monev Kepatuhan SPO
               </button>
             </a>
 
