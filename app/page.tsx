@@ -82,9 +82,9 @@ export default function Home() {
               </button>
             </a>
 
-             <a href="https://drive.google.com/file/d/1pQRAg_dm5K-575C1QMF-0nKyRZVez2Cb/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+             <a href="https://www.youtube.com/watch?v=dbvUu2oApXw" target="_blank" rel="noopener noreferrer">
               <button className="w-full py-3 bg-gray-200 text-gray-800 rounded-xl hover:bg-gray-300 active:scale-95 transition-all duration-200 font-medium shadow-sm hover:shadow-md">
-                Buku Panduan 
+                Video Panduan 
               </button>
             </a>
 
